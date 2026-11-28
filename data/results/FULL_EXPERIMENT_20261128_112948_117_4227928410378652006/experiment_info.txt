@@ -1,0 +1,75 @@
+
+OWNER-AWARE FAST FIT
+EXPERIMENT INFORMATION
+
+Status: COMPLETED
+Experiment: FULL_EXPERIMENT
+Recorded At: 2026-11-28T13:18:37.939486
+
+MEMORY CONFIGURATION
+
+Total Blocks: 1048576
+Block Size: 32 bytes
+Total Simulated Memory: 33554432 bytes
+Processes: 100
+
+BENCHMARK CONFIGURATION
+
+Algorithms: 4
+Workloads: 6
+Requests per Run: 500000
+Warm-up Runs per Algorithm: 3
+Measured Trials per Algorithm: 30
+External Sampling Interval: 1000
+Base Seed: 2026
+
+SYSTEM INFORMATION
+
+Operating System: Mac OS X
+OS Version: 26.6.2
+Architecture: aarch64
+Java Version: 21.0.8
+Java Vendor: Eclipse Adoptium
+JVM: OpenJDK 64-Bit Server VM
+Available Logical Processors: 8
+Maximum JVM Heap: 2048.00 MiB
+
+RESULTS
+
+Recorded Results: 720
+Benchmark Batch Time: 6529.372409 seconds
+
+NOTES
+
+Warm-up runs are excluded from raw results.
+
+Each measured trial uses an identical logical
+workload across all four algorithms.
+
+Allocator operation time excludes workload
+generation, request resolution, metrics
+collection, and fragmentation sampling.
+
+Replay wall time includes request processing
+and metrics collection.
+
+Batch time includes workload generation,
+warm-up runs, measured runs, and validation,
+but excludes final CSV and graph export.
+
+External fragmentation is sampled at a common
+configurable interval.
+
+Sample standard deviation uses n - 1.
+
+Graphs are generated automatically after the
+raw results and summary statistics are exported.
+
+Graph bars represent the mean of the measured
+trials. Error bars represent plus or minus
+one sample standard deviation, with lower
+bounds clipped at zero when necessary.
+
+Smoke Test graphs are preliminary results
+intended for functional validation.
+

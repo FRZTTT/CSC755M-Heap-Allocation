@@ -1,0 +1,117 @@
+
+OWNER-AWARE FAST FIT
+SCALABILITY SANITY CHECK
+
+Status: COMPLETED
+Experiment: SCALABILITY_SANITY_CHECK
+Recorded At: 2026-11-28T22:09:21.308641
+
+PURPOSE
+
+This experiment provides supplementary
+empirical evidence for the a priori runtime
+analysis of the allocation algorithms.
+
+It is a descriptive scalability sanity check,
+not an additional formal hypothesis test.
+
+MEMORY CONFIGURATIONS
+
+N = 2^16 : 65,536 blocks
+N = 2^18 : 262,144 blocks
+N = 2^20 : 1,048,576 blocks
+N = 2^22 : 4,194,304 blocks
+
+Simulated Memory Sizes:
+2 MiB, 8 MiB, 32 MiB, and 128 MiB
+
+Block Size: 32 bytes
+Processes: 100
+
+ALGORITHM CONFIGURATIONS
+
+NAIVE:
+N = 2^16 and N = 2^18 only.
+
+IMPROVED:
+All four memory sizes.
+
+OWNER_AWARE:
+All four memory sizes.
+
+TREAP_FIRST_FIT:
+All four memory sizes.
+
+BENCHMARK CONFIGURATION
+
+Workload: MIXED_RANDOM
+Requests per Run: 100000
+Warm-up Runs per Algorithm and Size: 2
+Measured Trials per Algorithm and Size: 5
+External Sampling Interval: 1000
+Base Seed: 2026
+
+Expected Measured Runs: 70
+Expected Warm-up Runs: 28
+Expected Measured Logical Requests: 7000000
+Expected Statistical Groups: 14
+
+SYSTEM INFORMATION
+
+Operating System: Mac OS X
+OS Version: 26.6.2
+Architecture: aarch64
+Java Version: 21.0.8
+Java Vendor: Eclipse Adoptium
+JVM: OpenJDK 64-Bit Server VM
+Available Logical Processors: 8
+Maximum JVM Heap: 2048.00 MiB
+
+RESULTS
+
+Recorded Results: 70
+Statistical Groups: 14
+Summary CSV Metric Rows: 70
+Graphs Generated: 4
+Benchmark Batch Time: 10.665411 seconds
+
+METHODOLOGICAL NOTES
+
+Warm-up runs are excluded from measured results.
+
+Within each memory configuration and trial,
+all selected algorithms receive the same
+generated logical request sequence.
+
+Large request sizes scale with available
+simulated memory capacity. Consequently,
+workloads at different memory sizes do not
+necessarily contain identical requests.
+
+Algorithm execution order is randomized.
+
+Time per executed operation is calculated
+as 1,000,000,000 divided by request throughput.
+
+Statistical summaries are grouped by memory
+size and algorithm.
+
+Sample standard deviation uses n - 1.
+
+Graph points represent the arithmetic means
+of five measured trials.
+
+Error bars represent plus or minus one sample
+standard deviation.
+
+Naive is excluded from the two larger memory
+sizes to limit benchmark execution time.
+
+Missing Naive measurements are not estimated.
+
+For completed experiments, benchmark batch time
+excludes CSV export and graph generation.
+
+The experiment does not independently prove
+theoretical asymptotic complexity.
+
